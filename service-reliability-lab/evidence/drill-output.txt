@@ -1,0 +1,41 @@
+{"status": "alive"}
+Normal (5 requests):
+200 0.001536s
+200 0.001737s
+200 0.001276s
+200 0.001200s
+200 0.001204s
+Injected slow mode (5 requests):
+200 0.353475s
+200 0.351903s
+200 0.351442s
+200 0.351726s
+200 0.352393s
+Injected failure (5 requests):
+503 0.001437s
+503 0.001053s
+503 0.001372s
+503 0.001264s
+503 0.001520s
+Health vs readiness:
+{"status": "alive"} -> 200
+{"ready": false} -> 503
+Recovery (5 requests):
+200 0.001760s
+200 0.002295s
+200 0.001794s
+200 0.001642s
+200 0.001366s
+lab_orders_requests_total{status="200"} 15
+lab_orders_requests_total{status="503"} 5
+lab_orders_duration_seconds_bucket{le="0.01"} 15
+lab_orders_duration_seconds_bucket{le="0.05"} 15
+lab_orders_duration_seconds_bucket{le="0.1"} 15
+lab_orders_duration_seconds_bucket{le="0.25"} 15
+lab_orders_duration_seconds_bucket{le="0.5"} 20
+lab_orders_duration_seconds_bucket{le="1"} 20
+lab_orders_duration_seconds_bucket{le="2"} 20
+lab_orders_duration_seconds_bucket{le="+Inf"} 20
+lab_incident_mode{mode="normal"} 1
+lab_incident_mode{mode="slow"} 0
+lab_incident_mode{mode="error"} 0

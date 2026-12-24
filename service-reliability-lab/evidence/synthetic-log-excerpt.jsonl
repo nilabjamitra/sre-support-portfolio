@@ -1,0 +1,6 @@
+{"event": "lab_mode_change", "mode": "normal", "timestamp": 1798140388.5293882}
+{"event": "order_request", "request_id": "074ad123-be77-4d78-b1bc-21070d6989ec", "status": 200, "mode": "normal", "duration_ms": 0.001, "timestamp": 1798140388.5438013}
+{"event": "lab_mode_change", "mode": "slow", "timestamp": 1798140388.6153476}
+{"event": "order_request", "request_id": "c861e2fc-6efa-4181-b914-78737d307fa4", "status": 200, "mode": "slow", "duration_ms": 352.065, "timestamp": 1798140388.9787834}
+{"event": "lab_mode_change", "mode": "error", "timestamp": 1798140390.4548264}
+{"event": "order_request", "request_id": "8cad723c-d2c2-4129-9e4d-e8d048ddb629", "status": 503, "mode": "error", "duration_ms": 0.001, "timestamp": 1798140390.4697034}

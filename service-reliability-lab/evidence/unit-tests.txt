@@ -1,0 +1,8 @@
+test_normal_failure_recovery (test_service.ServiceTests.test_normal_failure_recovery) ... ok
+test_slow_mode_histogram (test_service.ServiceTests.test_slow_mode_histogram) ... ok
+test_unknown_route (test_service.ServiceTests.test_unknown_route) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.399s
+
+OK
