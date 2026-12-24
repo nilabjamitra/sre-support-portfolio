@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: Service reliability lab
+    folder: Learning lab
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
