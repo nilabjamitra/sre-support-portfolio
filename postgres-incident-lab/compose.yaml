@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: local-lab-only
+      POSTGRES_DB: incident_lab
+    ports:
+      - "127.0.0.1:55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab -d incident_lab"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
