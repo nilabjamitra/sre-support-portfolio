@@ -19,4 +19,4 @@ Clone this repository or download the [complete portfolio ZIP](SRE%20Support%20P
 
 ## Verification
 
-The service lab's three integration tests and CLI incident drill ran successfully in the authoring environment. The database lab's two parser tests and Bash syntax checks passed. Docker and PostgreSQL were unavailable in the authoring environment, so the optional monitoring stack and actual database exercises remain to be verified. GitHub Actions is configured for both labs; check its actual run status separately. See each lab's README for details.
+The service lab's three integration tests and CLI incident drill ran successfully in the authoring environment. The database lab's two parser tests and Bash syntax checks passed. Docker and PostgreSQL were unavailable in the authoring environment. Subsequently, both jobs passed in [GitHub Actions](https://github.com/nilabjamitra/sre-support-portfolio/actions/runs/51654396325), including the live PostgreSQL diagnostic exercise on 60,000 synthetic orders. The optional monitoring dashboard and the applicant's own hands-on walkthrough remain unverified. See each lab's README for details.
